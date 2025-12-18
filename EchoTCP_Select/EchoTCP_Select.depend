@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1745777965 source:c:\users\hp\desktop\exam_reseau\echotcp_select\main.c
+	<stdio.h>
+	<winsock2.h>
+
+1745800732 source:c:\users\hp\desktop\exam_reseau\tcp\echotcp_select\main.c
+	<stdio.h>
+	<winsock2.h>
+	<time.h>
+	<string.h>
+

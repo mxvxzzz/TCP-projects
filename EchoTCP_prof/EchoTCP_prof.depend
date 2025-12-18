@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1745782976 source:c:\users\hp\desktop\exam_reseau\tcp\echotcp_prof\main.c
+	<stdio.h>
+	<winsock2.h>
+
